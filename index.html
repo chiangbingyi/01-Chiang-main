@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>01_姜秉邑_期中專題</title>
+    <link rel="stylesheet" href="./index..css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="icon" href="./img/favicon-16x16.png" />
+  </head>
+
+  <body>
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <div class="mobile-logo">
+        <img
+          src="https://www.figma.com/api/mcp/asset/1171b319-fb8d-4d05-91c2-c0beea540960"
+          alt=""
+        />
+      </div>
+      <div class="mobile-menu-icon">
+        <i class="fa-regular fa-folder-closed"></i>
+        <i class="fa-solid fa-user"></i>
+      </div>
+    </div>
+    <div class="mobile-navbar">
+      <div class="mobile-nav-item">
+        <span>台北出發</span>
+      </div>
+      <div class="mobile-nav-item">
+        <span>台中出發</span>
+      </div>
+      <div class="mobile-nav-item">
+        <span>高雄出發</span>
+      </div>
+      <div class="mobile-nav-item">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+    <!-- End Mobile Header -->
+    <header class="header">
+      <div class="header-area">
+        <div class="container">
+          <div class="top-left">
+            <span><i class="fa-solid fa-phone"></i>網路電話</span>
+            <span><i class="fa-solid fa-location-dot"></i>門市據點</span>
+          </div>
+          <div class="top-right">
+            <span><i class="fa-regular fa-folder-closed"></i>訂單查詢</span>
+            <span><i class="fa-solid fa-user"></i>同業登入</span>
+            <span><i class="fa-solid fa-user"></i>企業登入</span>
+            <span><i class="fa-solid fa-user"></i>會員登入</span>
+          </div>
+        </div>
+      </div>
+      <nav class="nav-area">
+        <div class="container">
+          <div class="logo">
+            <img src="./img/LOGO.png" alt="" />
+          </div>
+          <ul class="nav-area-menu">
+            <li><a href="#">台北出發</a></li>
+            <li><a href="#">台中出發</a></li>
+            <li><a href="#">高雄出發</a></li>
+            <li><a href="#">自由行</a></li>
+            <li><a href="#">迷你小團</a></li>
+            <li><a href="#">機票</a></li>
+            <li><a href="#">訂房</a></li>
+            <li><a href="#">票券</a></li>
+            <li><a href="#">台灣旅遊</a></li>
+            <li><a href="#">郵輪</a></li>
+            <li><a href="#">護照</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <section class="hero-section">
+      <div class="hero-banner">
+        <img src="./img/bg1.webp" alt="" />
+        <div class="banner-content"></div>
+      </div>
+
+      <div class="search-bar">
+        <div class="search-tabs">
+          <button class="tab active">
+            <i class="fa-solid fa-flag"></i> 團體旅遊
+          </button>
+          <button class="tab">
+            <i class="fa-solid fa-suitcase"></i> 自由行
+          </button>
+          <button class="tab"><i class="fa-solid fa-plane"></i> 機票</button>
+          <button class="tab"><i class="fa-solid fa-hotel"></i> 訂房</button>
+          <button class="tab"><i class="fa-solid fa-ship"></i> 郵輪</button>
+        </div>
+
+        <div class="search-body">
+          <div class="input-group">
+            <label>出發地</label>
+            <input type="text" placeholder="不限" />
+          </div>
+          <div class="input-group">
+            <label>目的地</label>
+            <input type="text" placeholder="選擇目的地" />
+          </div>
+          <div class="input-group">
+            <label>出發區間</label>
+            <input type="text" value="2026-02-04" />
+          </div>
+          <div class="input-group">
+            <label>關鍵字</label>
+            <input type="text" placeholder="請輸入景點、團號、產品名稱" />
+          </div>
+          <button class="btn-search">搜尋</button>
+        </div>
+
+        <div class="search-footer">
+          <label><input type="checkbox" /> 只找已成團</label>
+          <label><input type="checkbox" /> 只找可報名</label>
+        </div>
+      </div>
+    </section>
+    <section class="hot-area">
+      <div class="container">
+        <div class="hot-area-title">
+          <div class="title-group">
+            <h2>熱門目的地</h2>
+            <p>探索精選旅遊地點，開啟您的夢想之旅</p>
+          </div>
+          <a href="#" class="view-all"
+            >查看全部 <i class="fa-solid fa-circle-arrow-right"></i
+          ></a>
+        </div>
+        <div class="hot-area-grid">
+          <div
+            class="dest-card-1"
+            style="background-image: url(./img/賞櫻.jpg)"
+          >
+            <div class="card-content">
+              <h3>日本</h3>
+              <p>賞櫻攻略</p>
+              <span class="explore">探索更多 &rarr;</span>
+            </div>
+          </div>
+          <div
+            class="dest-card-2"
+            style="background-image: url(./img/歐洲.jpg)"
+          >
+            <div class="card-content">
+              <h3>歐洲</h3>
+              <p>浪漫之旅</p>
+              <span class="explore">探索更多 &rarr;</span>
+            </div>
+          </div>
+          <div
+            class="dest-card-3"
+            style="background-image: url(./img/北海道.jpg)"
+          >
+            <div class="card-content">
+              <h3>北海道</h3>
+              <p>冬季戀歌</p>
+              <span class="explore">探索更多 &rarr;</span>
+            </div>
+          </div>
+          <div
+            class="dest-card-4"
+            style="background-image: url(./img/海島.jpg)"
+          >
+            <div class="card-content">
+              <h3>海島度假</h3>
+              <p>陽光沙灘</p>
+              <span class="explore">探索更多 &rarr;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="group-travel">
+      <div class="container">
+        <div class="section-container">
+          <h2 class="section-title">國外團體旅遊</h2>
+
+          <div class="region-tabs">
+            <button class="region-btn active">日本</button>
+            <button class="region-btn">韓國</button>
+            <button class="region-btn">越南</button>
+            <button class="region-btn">泰國</button>
+            <button class="region-btn">歐洲</button>
+            <button class="region-btn">美加</button>
+            <button class="region-btn">紐澳</button>
+          </div>
+        </div>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/中四國.jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">超值中四國5日｜嚴島神社、道後溫泉</h3>
+              <p class="departure">台北-桃園出發</p>
+              <div class="product-tags">
+                <div>廣島嚴島神社</div>
+                <div>千光寺</div>
+              </div>
+              <div class="product-price">
+                <span>NT$28,999<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/促銷青森.png" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                促銷青森~弘前城、秋田內陸鐵道、奧入瀨溪4日
+              </h3>
+              <p class="departure">台北-桃園出發</p>
+              <div class="product-tags">
+                <div>青森進出</div>
+                <div>奧入瀨溪</div>
+                <div>秋田內陸鐵道</div>
+              </div>
+              <div class="product-price">
+                <span>NT$25,900<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/玩味四國.jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                玩味四國4日｜淘金列車、遊船秘境、烏龍手作
+              </h3>
+              <p class="departure">台北-桃園出發</p>
+              <div class="product-tags">
+                <div>道後溫泉</div>
+                <div>金治毛巾</div>
+                <div>松山城</div>
+              </div>
+              <div class="product-price">
+                <span>NT$28,500<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/悠遊北陸.jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                悠遊北陸~童話合掌村、兼六園、長良川鐵道6日
+              </h3>
+              <p class="departure">台北-桃園出發</p>
+              <div class="product-tags">
+                <div>童話合掌村</div>
+                <div>高山陣屋</div>
+                <div>惠那峽</div>
+              </div>
+              <div class="product-price">
+                <span>NT$31,900<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="next-arrow">
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="single-travel">
+      <div class="container">
+        <div class="section-container">
+          <h2 class="section-title">國外自由行</h2>
+          <div class="region-tabs">
+            <button class="region-btn active">日本自由行</button>
+            <button class="region-btn">韓國自由行</button>
+            <button class="region-btn">東南亞自由行</button>
+            <button class="region-btn">港澳自由行</button>
+          </div>
+        </div>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/下載.jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                【樂桃｜花見賞櫻季】關西精選飯店自由行6日(含稅)
+              </h3>
+              <p class="departure">高雄-小港機場</p>
+              <div class="product-tags">
+                <div>有房有位</div>
+              </div>
+              <div class="product-price">
+                <span>NT$27,888<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/desc_rz5WLslFJql8Q2.webp" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                【東京5日｜初春賞櫻】淺草塔威諾斯飯店(含稅) 
+              </h3>
+              <p class="departure">台北-桃園機場</p>
+              <div class="product-tags">
+                <div>淺草站A1出口步行約4分鐘</div>
+              </div>
+              <div class="product-price">
+                <span>NT$16,800<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/下載 (1).jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                【仙台自由行】KOKO仙台站West飯店6日(含稅)
+              </h3>
+              <p class="departure">高雄-小港機場</p>
+              <div class="product-tags"></div>
+              <div class="product-price">
+                <span>NT$26,599<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img">
+              <img src="./img/images.jpg" alt="" />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">
+                北海道5日｜冬季賞雪】札幌薄野彩鴻飯店(含稅)
+              </h3>
+              <p class="departure">台北-桃園機場</p>
+              <div class="product-tags">
+                <div>長榮OR華航OR星宇</div>
+                <div>保證入住</div>
+              </div>
+              <div class="product-price">
+                <span>NT$28,900<span class="little">起</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="next-arrow">
+            <i class="fa-solid fa-chevron-right"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="recommend-area">
+      <div class="section-container">
+        <div class="section-header-container">
+          <div class="section-title-container">
+            <p class="section-title">專屬推薦</p>
+          </div>
+        </div>
+        <div class="button-group">
+          <div class="button primary-button">
+            <p>人氣航線</p>
+          </div>
+          <div class="button secondary-button">
+            <p>機酒自由配</p>
+          </div>
+          <div class="button secondary-button">
+            <p>全球訂房</p>
+          </div>
+          <div class="button secondary-button">
+            <p>票券</p>
+          </div>
+        </div>
+      </div>
+      <div class="recommend-slider">
+        <button class="arrow prev">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="recommend-grid">
+          <div class="rec-card">
+            <img src="./img/鳳凰城.jpg" alt="" />
+            <div class="rec-overlay">
+              <h3>華航直飛鳳凰城</h3>
+              <p>中華航空北美好康促銷優惠</p>
+            </div>
+          </div>
+
+          <div class="rec-card">
+            <img src="./img/神戶.jpg" alt="長榮航空神戶開航" />
+            <div class="rec-overlay">
+              <h3>長榮航空神戶開航</h3>
+              <p>探索神戶迷人風采</p>
+            </div>
+          </div>
+
+          <div class="rec-card">
+            <img src="./img/delta.jpg" alt="" />
+            <div class="rec-overlay">
+              <h3>達美航空歡慶開行西雅圖</h3>
+              <p>台北-西雅圖天天直飛</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="arrow next">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+    <section class="other-services-section">
+      <div class="section-container">
+        <div class="section-header-container">
+          <div class="section-title-container">
+            <p class="section-title-small">其他服務</p>
+          </div>
+        </div>
+        <div class="button-group">
+          <div class="button white-border-button">
+            <p>卡友優惠</p>
+          </div>
+          <div class="button white-border-button">
+            <p>護照簽證</p>
+          </div>
+          <div class="button white-border-button">
+            <p>付款流程</p>
+          </div>
+          <div class="button white-border-button">
+            <p>門市據點</p>
+          </div>
+          <div class="button white-border-button">
+            <p>旅遊攻略</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="footer-top-section">
+        <div class="footer-links-bar">
+          <div class="footer-link-item">
+            <p>關於五福</p>
+          </div>
+          <div class="footer-link-item">
+            <p>投資人專區</p>
+          </div>
+          <div class="footer-link-item">
+            <p>永續五福</p>
+          </div>
+          <div class="footer-link-item">
+            <p>人才招募</p>
+          </div>
+          <div class="footer-link-item">
+            <p>隱私權政策</p>
+          </div>
+          <div class="footer-link-item">
+            <p>網站導覽</p>
+          </div>
+        </div>
+        <div class="footer-contact-info">
+          <div class="footer-contact-column">
+            <div class="footer-logo-container">
+              <img alt="LOGO" src="./img/logo-small.png" />
+            </div>
+            <div class="address-text">
+              <p>台灣高雄市807三民區博愛一路28號2樓、3樓</p>
+              <p>代表人：許順富</p>
+              <p>發言人：錢緯銘</p>
+              <p>統一編號：22835878</p>
+              <p>交觀綜 2023 號</p>
+              <p>品保高字 0059 號</p>
+            </div>
+            <div class="contact-buttons-group">
+              <div class="contact-button">
+                <img alt="Icon" src="./img/Icon.png" />
+                <p>網路電話</p>
+              </div>
+              <div class="contact-button">
+                <img alt="Icon" src="./img/Icon1.png" />
+                <p>門市據點</p>
+              </div>
+            </div>
+          </div>
+          <div class="footer-service-columns">
+            <div class="service-column">
+              <p class="service-title">國內外旅遊</p>
+              <div class="service-details">
+                <p>台北 (02) 2547-1155</p>
+                <p>桃園 (03) 336-8811</p>
+                <p>台中 (04) 2326-6111</p>
+                <p>台南 (06) 238-9111</p>
+                <p>高雄 (07) 323-1166</p>
+              </div>
+            </div>
+            <div class="service-column">
+              <p class="service-title">機票、訂房、票券</p>
+              <div class="service-details">
+                <p>台北 (02) 2718-8500</p>
+                <p>桃園 (03) 336-8811</p>
+                <p>台中 (04) 2322-4535</p>
+                <p>台南 (06) 238-9111</p>
+                <p>高雄 (07) 323-1166</p>
+              </div>
+            </div>
+            <div class="service-column">
+              <p class="service-title">企業服務、員工旅遊</p>
+              <div class="service-details">
+                <p>台北 (02) 2718-8001</p>
+                <p>台中 (04) 2326-7666</p>
+                <p>高雄 (07) 321-2292</p>
+                <div class="custom-tour-info">
+                  <p class="bold-text">國內客製包團</p>
+                  <p>全台 (02) 6609-7100</p>
+                </div>
+              </div>
+            </div>
+            <div class="service-column">
+              <p class="service-title">旅客服務</p>
+              <div class="service-details">
+                <p>護照簽證</p>
+                <p>匯款資訊</p>
+                <p>卡友優惠</p>
+                <p>電子報</p>
+                <p>傳真刷卡單</p>
+              </div>
+            </div>
+            <div class="service-column">
+              <p class="service-title">聯絡我們</p>
+              <div class="service-details">
+                <p>客服信箱</p>
+                <p>客服聯絡人：林珊宇</p>
+                <p>(02)6609-7119</p>
+                <p>服務時間：週一到週五</p>
+                <p>08:40-12:40、14:00-18:00</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-media-links">
+            <img alt="Facebook" src="./img/facebook 1.png" />
+            <img alt="Line" src="./img/line 1.png" />
+            <img alt="Youtube" src="./img/youtube 1.png" />
+            <img alt="Instagram" src="./img/instagram 1.png" />
+          </div>
+          <p class="customer-service-hotline">
+            <span class="hotline-number">4066-9888</span>
+            <span class="hotline-text"> 全台市話直撥，手機加(02)</span>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <div class="copyright-info">
+          <p>1988-2026 © Lifetour All Rights Reserved.</p>
+        </div>
+        <div class="payment-methods">
+          <img alt="Visa Card" src="./img/visa-card 1.png" />
+        </div>
+      </div>
+    </footer>
+    <button class="mobile-back-to-top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>
